@@ -498,8 +498,8 @@
           "awayTeamSpread": "4.5",
           "dayId": 1,
           "dateTimeUtc": "20261129182000",
-          "homePoints": 0,
-          "awayPoints": 0
+          "homePoints": 13,
+          "awayPoints": 16
         },
         {
           "id": 40,
@@ -509,8 +509,8 @@
           "awayTeamSpread": "3",
           "dayId": 2,
           "dateTimeUtc": "20261130181000",
-          "homePoints": 0,
-          "awayPoints": 0
+          "homePoints": 20,
+          "awayPoints": 38
         }
       ]
     },
