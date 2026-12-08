@@ -526,8 +526,8 @@
           "awayTeamSpread": "-1.5",
           "dayId": 5,
           "dateTimeUtc": "20261203181000",
-          "homePoints": 0,
-          "awayPoints": 0
+          "homePoints": 10,
+          "awayPoints": 17
         },
         {
           "id": 42,
@@ -537,8 +537,8 @@
           "awayTeamSpread": "-2.5",
           "dayId": 1,
           "dateTimeUtc": "20261206182000",
-          "homePoints": 0,
-          "awayPoints": 0
+          "homePoints": 13,
+          "awayPoints": 10
         },
         {
           "id": 43,
@@ -548,8 +548,8 @@
           "awayTeamSpread": "6.5",
           "dayId": 2,
           "dateTimeUtc": "20261207181000",
-          "homePoints": 0,
-          "awayPoints": 0
+          "homePoints": 36,
+          "awayPoints": 10
         }
       ]
     },
@@ -560,9 +560,9 @@
         {
           "id": 44,
           "weekId": 14,
-          "homeTeamId": 25,
-          "awayTeamId": 10,
-          "awayTeamSpread": "",
+          "homeTeamId": 21,
+          "awayTeamId": 20,
+          "awayTeamSpread": "-5.5",
           "dayId": 5,
           "dateTimeUtc": "20261210181000",
           "homePoints": 0,
@@ -571,9 +571,9 @@
         {
           "id": 45,
           "weekId": 14,
-          "homeTeamId": 9,
-          "awayTeamId": 12,
-          "awayTeamSpread": "",
+          "homeTeamId": 12,
+          "awayTeamId": 4,
+          "awayTeamSpread": "-2.5",
           "dayId": 1,
           "dateTimeUtc": "20261213182000",
           "homePoints": 0,
@@ -582,9 +582,9 @@
         {
           "id": 46,
           "weekId": 14,
-          "homeTeamId": 26,
-          "awayTeamId": 23,
-          "awayTeamSpread": "",
+          "homeTeamId": 15,
+          "awayTeamId": 27,
+          "awayTeamSpread": "6.5",
           "dayId": 2,
           "dateTimeUtc": "20261214181000",
           "homePoints": 0,
