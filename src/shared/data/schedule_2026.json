@@ -608,6 +608,17 @@
           "awayPoints": 0
         },
         {
+          "id": 62,
+          "weekId": 15,
+          "homeTeamId": 4,
+          "awayTeamId": 6,
+          "awayTeamSpread": "3",
+          "dayId": 1,
+          "dateTimeUtc": "20261219182000",
+          "homePoints": 0,
+          "awayPoints": 0
+        },
+        {
           "id": 48,
           "weekId": 15,
           "homeTeamId": 20,
