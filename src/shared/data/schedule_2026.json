@@ -703,25 +703,25 @@
         },
         {
           "id": 63,
-          "weekId": 15,
+          "weekId": 16,
           "homeTeamId": 9,
           "awayTeamId": 15,
           "awayTeamSpread": "-3.5",
           "dayId": 1,
           "dateTimeUtc": "20261227182000",
-          "homePoints": 34,
-          "awayPoints": 28
+          "homePoints": 0,
+          "awayPoints": 0
         },
         {
           "id": 64,
-          "weekId": 15,
+          "weekId": 16,
           "homeTeamId": 11,
           "awayTeamId": 23,
           "awayTeamSpread": "5.5",
           "dayId": 1,
           "dateTimeUtc": "20261228182000",
-          "homePoints": 34,
-          "awayPoints": 28
+          "homePoints": 0,
+          "awayPoints": 0
         }
       ]
     },
